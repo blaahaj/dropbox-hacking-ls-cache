@@ -1,4 +1,3 @@
-import { Dropbox } from "dropbox";
 import { lister, ListerArgs } from "@blaahaj/dropbox-hacking-lister";
 import { StateDir } from "@blaahaj/dropbox-hacking-ls-cache";
 import {
@@ -8,7 +7,8 @@ import {
   writeStderr,
   writeStdout,
 } from "@blaahaj/dropbox-hacking-util";
-import { runAsMain, type Handler } from "@blaahaj/dropbox-hacking-util/cli";
+import { type Handler, runAsMain } from "@blaahaj/dropbox-hacking-util/cli";
+import { Dropbox } from "dropbox";
 
 const verb = "ls-cache";
 

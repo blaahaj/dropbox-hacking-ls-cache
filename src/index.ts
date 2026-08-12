@@ -154,7 +154,7 @@ export class StateDir {
         if (data !== undefined) {
           data = {
             ...data,
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-argument, @typescript-eslint/no-unsafe-member-access
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
             entries: this.entriesToMap((data as any).entries),
           };
         }
